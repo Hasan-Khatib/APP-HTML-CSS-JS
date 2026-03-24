@@ -1,0 +1,481 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    position: relative;
+    font-family: "Quicksand", sans-serif;
+}
+body li{
+    list-style: none;
+}
+body li a{
+    text-decoration: none;
+}
+
+
+/*                                            <<Start-header>> */
+
+.container-header {
+    width: 100%;
+    height: 80px;
+    background-color: rgba(253, 253, 253, 0.6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* ///////////////////// */
+.header-img {
+    margin-left: 50px;
+}
+.header-img img {
+    width: 150px;
+    height: 70px;
+}
+/* //////////////////// */
+.header-content input {
+    position: relative;
+    width: 400px;
+    height: 50px;
+    border-radius: 40px;
+    padding: 0px 15px;
+    font-size: 18px;
+    border: none;
+    background-color: rgb(250, 243, 225 , 0.5);
+}
+.header-content input:hover {
+    background-color: rgb(250, 243, 225 , 0.8);
+}
+.header-content input:focus {
+    outline: none;
+    box-shadow: 0px 0px 3px 1px rgba(46, 44, 44, 0.3);
+}
+.header-content i {
+    position: absolute;
+    left: 975px;
+    top: 32px;
+    color: rgb(0, 0, 0 , 0.5);
+}
+/* //////////////////// */
+.header-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    min-width:100px;
+    height: 80px;
+}
+.header-icon a{
+    width: 30px;
+    color: rgb(0, 0, 0 , 0.7);
+    margin: 0px 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+.header-icon a:hover {
+    color: rgb(0, 0, 0 , 0.4);
+    transition: 0.3s;
+}
+.header-icon .circle-icon-user {
+    position: absolute;
+    left: -50px;
+    top: 21px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid rgb(0, 0, 0 , 0.7);
+    text-align: center;
+}
+.header-icon .circle-icon-user a {
+    line-height: 35px;
+}
+.header-icon .user_info{
+    display: none;
+    max-width: 250px;
+}
+.header-icon .shopping .circle-count-shopping {
+    position: absolute;
+    z-index: 0;
+    left: 25px;
+    top: 5px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background-color: rgb(194, 34, 34);
+    text-align: center;
+    color: white;
+    font-size: 13px;
+}
+.header-icon .shopping {
+    position: relative;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.container-header .header-icon .shopping .drop-shopping {
+    position: absolute;
+    top: 100%;
+    /* left: -190%; */
+    right: 0;
+    width: 200px;
+    height: 400px;
+    border-radius: 15px;
+    background-color: rgb(253 , 253 , 253 , 0.6);
+    box-shadow: 0px 4px 10px rgba(0 , 0  , 0 , 0.15);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: 0.3s ease;
+}
+.container-header .header-icon .shopping .drop-shopping div {
+    min-height: 30px;
+    padding: 5px;
+    /* background-color: blue; */
+}
+.container-header .header-icon .shopping .drop-shopping a {
+    display: block;
+    margin: auto;
+    width: 100%;
+    margin-top: 166%;
+    text-decoration: none;
+    border-top: 1px solid rgb(0, 0, 0 , 0.4);
+}
+.container-header .header-icon .shopping:hover .drop-shopping{
+    opacity: 1;
+    transition: 0.3s ease;
+    visibility: visible;
+    transform: translateY(0px);
+}
+.header-icon .log_out {
+    width: 50px;
+    height: 40px;
+    font-size: 14px;
+    text-align: center;
+    color: red;
+    text-decoration: none;
+    border: 1px solid rgb(255, 0, 0 , 0.7);
+    margin-left: 15px;
+}
+.header-icon .log_out:hover {
+    box-shadow: 0px 0px 0px 1px rgb(255, 0, 0 , 0.7);
+    font-weight: 500;
+    color: rgb(255, 0, 0 , 0.7);
+}
+/* //////////////////// */
+header .line-end-header {
+    width: 100%;
+    height: 1px;
+    margin: 0;
+    background-color: rgb(0, 0, 0 , 0.1);
+}
+/* //////////////////// */
+header .header-line-2 {
+    width: 100%;
+    height: 50px;
+    background-color: rgba(253, 253, 253, 0.6);
+}
+header .header-line-2 nav ul {
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    gap: 30px;
+    font-size: 18px;
+}
+header .header-line-2 nav ul li{
+    position: relative;
+}
+header .header-line-2 nav ul a {
+    position: relative;
+    text-decoration: none;
+    color: rgb(0, 0, 0 , 0.7);
+    font-weight: 500;
+}
+header .header-line-2 nav ul li .a-line::after {
+    position: absolute;
+    content: "";
+
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 0.5px;
+
+    background-color: rgb(255, 206, 91);
+    transition: 0.3s;
+    margin: -3px 0px;
+    visibility: hidden;
+}
+header .header-line-2 nav ul li .a-line:hover::after {
+    visibility: visible;
+    width: 100%;
+    height: 0.5px;
+    background-color: rgb(255, 207, 94);
+    transition: 0.3s;
+}
+header .header-line-2 nav ul li .a-line.active::after {
+    visibility: visible;
+    width: 100%;
+}
+header .header-line-2 nav ul li .menu-shopping {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 200px;
+    min-height: 175px;
+    border-radius: 15px;
+    background-color: rgb(253 , 253 , 253 , 0.6);
+    box-shadow: 0px 4px 10px rgba(0 , 0  , 0 , 0.15);
+    transition: 0.3s;
+    opacity: 0;
+    visibility: hidden;
+}
+header .header-line-2 nav ul li:hover .menu-shopping{
+    transform: translateY(10px);
+    visibility: visible;
+    opacity: 1;
+    transition: 0.3s;
+}
+header .header-line-2 nav ul li .menu-shopping nav ul {
+    display: flex;
+    flex-direction: column;
+}
+header .header-line-2 nav ul li .menu-shopping nav ul li .a-menu-shopping{
+    font-size: 18px;
+    padding: 10px;
+    color: rgb(0, 0, 0 , 0.5);
+}
+header .header-line-2 nav ul li .menu-shopping nav ul li .a-menu-shopping:hover{
+    color: rgb(0, 0, 0 , 0.9);
+}
+/*                                            <<End-header>> */
+
+/*                                            <<Start-main>> */
+.container-main {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    height: 580px;
+}
+main .container-main .main-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgb(250, 243, 225 , 0.3);
+}
+main .container-main .main-content h1 {
+    font-family: "Playpen Sans", cursive;
+    font-weight: 400;
+    font-size: 35px;
+    color: rgb(0, 0, 0 , 0.7);
+    margin-bottom: 80px;
+    padding: 0px 1px;
+}
+main .container-main .main-content a{
+    font-family: "Playpen Sans", cursive;
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    width: 200px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 22px;
+    border-radius: 20px;
+    background-color:burlywood;
+}
+main .container-main .main-content a:hover {
+    background-color:rgb(222, 184, 135 ,0.7);
+}
+main .container-main .main-img {
+    flex: 1;
+    background: white url(../images/—Pngtree—luxurious\ perfume\ bottle\ display\ soft_16498260.jpg) scroll no-repeat center ;
+    background-size: cover;
+}
+
+/*                                            <<End-Main>> */
+
+/*                                            <<Start-Section-1>> */
+
+.section-1 {
+    width: 100%;
+    height: 820px;
+}
+.container-section-1 {
+    width: 90%;
+    height: 820px;
+    margin: 50px auto;
+}
+.container-section-1 .products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+.container-section-1 .products .product{
+    width: 23%;
+    box-shadow: 0px 8px 20px rgb(0, 0, 0 , 0.15);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    transition: 0.2s;
+}
+.container-section-1 .products .product:hover {
+    box-shadow: -12px 20px 10px rgb(0, 0, 0 , 0.2);
+    transform: translateY(-15px);
+    transition: 0.2s;
+}
+.container-section-1 .products .product:has(button:active){
+    transform: translateY(-20px);
+    transition: transform 0.1s ease;
+}
+.container-section-1 .products .product img {
+    border-radius: 15px;
+    width: 90%;
+    height: 275px;
+    margin: 10px 0px;
+    object-fit: cover;
+}
+.container-section-1 .products .product .product-content h4 {
+    color: rgb(0, 0, 0 , 0.7);
+}
+.container-section-1 .products .product .product-content .company {
+    color: rgb(0, 0, 0 , 0.54);
+}
+.container-section-1 .products .product .product-content .price {
+    color: rgb(230, 154, 54);
+}
+.container-section-1 .products .product .product-content button{
+    cursor: pointer;
+    position: relative;
+    width: 100%;
+    color: rgb(230, 154, 54);
+    border: 1px solid rgb(230, 154, 54);
+    background-color: white;
+    height: 30px;
+    display: block;
+    margin: auto;
+    margin-bottom: 10px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s;
+    
+}
+.container-section-1 .products .product .product-content button .text {
+    position: absolute;
+    font-size: 16px;
+    transition: 0.2s;
+}
+.container-section-1 .products .product .product-content button .icon {
+    position: absolute;
+    opacity: 0;
+    font-size: 18px;
+    transform: translateY(10px);
+    transition: opacity 0.2s ease , transform 0.2s ease;
+
+}
+.container-section-1 .products .product .product-content .button-cart:hover {
+    background-color: rgb(230, 154, 54 , 0.7);
+    color: white;
+}
+.container-section-1 .products .product .product-content .button-favorites:hover {
+    background-color: rgb(255, 0, 0 , 0.5);
+    color: white;
+}
+.container-section-1 .products .product .product-content button:hover .text{
+    opacity: 0;
+    transition: 0.2s;
+}
+.container-section-1 .products .product .product-content button:hover .icon{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.container-section-1 .products .product .product-content {
+    transform: translateY(80px);
+    transition: 0.2s;
+    line-height: 35px;
+}
+.container-section-1 .products .product:hover .product-content{
+    transform: translateY(-10px);
+    transition: 0.2s;
+}
+/*///////////////////////////////////// */
+/* ------------------------------
+   تصميم القائمة المنسدلة للسلة
+------------------------------ */
+.drop-shopping {
+    padding: 10px;
+    overflow-y: auto;
+}
+
+/* عنصر المنتج داخل القائمة */
+.drop-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.drop-item:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: translateY(-2px);
+}
+
+/* اسم المنتج */
+.drop-item span {
+    font-size: 14px;
+    color: rgb(0, 0, 0, 0.7);
+    font-weight: 500;
+}
+
+/* أزرار + و - */
+.drop-item button {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: burlywood;
+    color: white;
+    transition: 0.2s;
+}
+
+.drop-item button:hover {
+    background-color: rgb(222, 184, 135);
+}
+
+/* رقم الكمية */
+.drop-item div span {
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(0, 0, 0, 0.7);
+}
+.no-products-message {
+    color: #d4af37; /* ذهبي */
+    font-size: 26px;
+    text-align: center;
+    margin-top: 40px;
+    font-weight: bold;
+}
+
+
+
+
+
+

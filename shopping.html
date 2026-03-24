@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/shopping.css">
+</head>
+<body>
+
+<header>
+    <div class="container-header">
+
+            <div class="header-img">
+                <a href="index.html"> <img class="" src="images/pngtree-golden-logo-for-perfume-png-image_3971670.png" alt="Logo"> </a>
+            </div>
+            
+            <div class="header-content">
+                <input type="text" placeholder="Search on ..." >
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <div class="header-icon" id="header-icon">
+                <div class="user_info" id="user_info"><a href="#"></a></div>
+                
+
+                <div class="circle-icon-user" id="circle-icon-user">
+                    <a id="account" href="./register.html" title="حسابي"><i class="fa-regular fa-user"></i></a>
+                </div>
+                
+
+
+                <a class="heart" href="./heart.html" title="المفضلة"><i class="fa-regular fa-heart heart"></i></a>
+
+                <div class="shopping">
+
+                    <a href="./shopping.html" title="سلة المشتريات">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="circle-count-shopping">0</span>
+                    </a>
+
+                    <div class="drop-shopping">
+                        <div></div>
+                        <a href="./shopping.html">View all shopping</a>
+                    </div>
+                </div>
+                <a class="log_out" id="log_out" href="#" title="تسجيل خروج">Log Out</a>
+            </div>
+
+        </div>
+        <p class="line-end-header"></p>
+        <div class="header-line-2">
+            <nav>
+                <ul>
+                    <li><a class="a-line active" href="./index.html">Home</a></li>
+                    <li>
+                        <a class="a-line" href="#">Shopping</a>
+                        <div class="menu-shopping">
+                            <nav>
+                                <ul>
+                                    <li><a class="a-menu-shopping" href="./Men's perfumes.html">Men's perfumes</a></li>
+                                    <li><a class="a-menu-shopping" href="./Women's perfumes.html">Women's perfumes</a></li>
+                                    <li><a class="a-menu-shopping" href="./Unisex perfumes.html">Unisex perfumes</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </li>
+                    <li><a class="a-line" href="#">About</a></li>
+                    <li><a class="a-line" href="#">Contact US</a></li>
+                </ul>
+            </nav>
+        </div>
+</header>
+
+<h1 class="page-title">Shopping Cart</h1>
+
+<div class="shopping-container">
+    <div id="cart-items"></div>
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/shopping.js"></script>
+
+</body>
+</html>

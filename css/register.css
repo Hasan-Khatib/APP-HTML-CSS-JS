@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: aliceblue;
+}
+.container-form-registr {
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 450px;
+    position: absolute;
+    border-radius: 15px;
+    background-color: rgba(87, 87, 87, 0.374);
+    transform: translate(-50% , -50%);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.title h1{
+    width: 140px;
+    margin: auto;
+    padding-top: 25px;
+    font-family: "Playpen Sans", cursive;
+    font-weight: 400;
+    color: rgb(0, 0, 0 , 0.6);
+    border-bottom: 3px solid rgb(222, 184, 135 , 0.7);
+}
+.container-form-registr i {
+    position: absolute;
+    left: 48px;
+    top: 9px;
+    color: rgb(0, 0, 0 , 0.7);
+}
+.container-form-registr .i-email {
+    left: 48px;
+    top: 30px;
+}.container-form-registr .i-password {
+    left: 48px;
+    top: 10px;
+}
+.container-form-registr .form-input {
+    position: relative;
+    text-align: center;
+}
+.container-form-registr .form-input:nth-child(2) input {
+    margin-top: 20px;
+}
+.container-form-registr .form-input input{
+    font-family: "Playpen Sans", cursive;
+    width: 320px;
+    height: 35px;
+    font-size: 16px;
+    padding-left: 35px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+.container-form-registr .form-input input:focus {
+    box-shadow: 0px 0px 2px 4px rgb(222, 184, 135 , 0.6);
+}
+.container-form-registr .submit{
+    text-align: center;
+    margin-bottom: -15px;
+    margin-top: 15px;
+}
+.container-form-registr .submit button {
+    width: 200px;
+    height: 40px;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    cursor: pointer;
+    border-radius: 25px;
+    color: rgb(0, 0, 0 , 0.7);
+    font-family: "Playpen Sans", cursive;
+    background-color: rgb(222, 184, 135 , 0.6);
+}
+.container-form-registr .submit button:hover {
+    background-color: burlywood;
+}
+.container-form-registr p {
+    font-size: 15px;
+    color: rgb(0, 0, 0 , 0.5);
+    text-align: center;
+}
